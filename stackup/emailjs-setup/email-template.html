@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Contact Inquiry — StackUp Web Agency</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f0f4f8;font-family:'Segoe UI',Arial,sans-serif;">
+
+  <table width="100%" cellpadding="0" cellspacing="0" style="background:#f0f4f8;padding:40px 0;">
+    <tr>
+      <td align="center">
+        <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;">
+
+          <!-- ── Header ── -->
+          <tr>
+            <td style="background:linear-gradient(135deg,#1e40af 0%,#2563eb 50%,#3b82f6 100%);border-radius:16px 16px 0 0;padding:40px 48px;text-align:center;">
+              <p style="margin:0 0 8px;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#bfdbfe;font-weight:600;">
+                StackUp Web Agency
+              </p>
+              <h1 style="margin:0;font-size:28px;font-weight:700;color:#ffffff;line-height:1.3;">
+                New Contact Inquiry
+              </h1>
+              <p style="margin:12px 0 0;font-size:15px;color:#93c5fd;">
+                Someone reached out through your website
+              </p>
+            </td>
+          </tr>
+
+          <!-- ── Body ── -->
+          <tr>
+            <td style="background:#ffffff;padding:40px 48px;">
+
+              <!-- Greeting -->
+              <p style="margin:0 0 24px;font-size:16px;color:#334155;line-height:1.6;">
+                Hey team 👋 — you've got a new message from your website contact form. Here are the details:
+              </p>
+
+              <!-- Sender Details Card -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;margin-bottom:28px;">
+                <tr>
+                  <td style="padding:24px 28px;">
+
+                    <!-- Name -->
+                    <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:20px;">
+                      <tr>
+                        <td style="width:36px;vertical-align:top;padding-top:2px;">
+                          <div style="width:32px;height:32px;background:#dbeafe;border-radius:8px;text-align:center;line-height:32px;font-size:16px;">👤</div>
+                        </td>
+                        <td style="padding-left:14px;">
+                          <p style="margin:0 0 2px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:#94a3b8;">Full Name</p>
+                          <p style="margin:0;font-size:16px;font-weight:600;color:#0f172a;">{{from_name}}</p>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <!-- Email -->
+                    <table width="100%" cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td style="width:36px;vertical-align:top;padding-top:2px;">
+                          <div style="width:32px;height:32px;background:#dbeafe;border-radius:8px;text-align:center;line-height:32px;font-size:16px;">✉️</div>
+                        </td>
+                        <td style="padding-left:14px;">
+                          <p style="margin:0 0 2px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:#94a3b8;">Email Address</p>
+                          <a href="mailto:{{from_email}}" style="margin:0;font-size:16px;font-weight:600;color:#2563eb;text-decoration:none;">{{from_email}}</a>
+                        </td>
+                      </tr>
+                    </table>
+
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Message Section -->
+              <p style="margin:0 0 10px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#94a3b8;">
+                💬 Their Message
+              </p>
+              <div style="background:#f0f9ff;border-left:4px solid #2563eb;border-radius:0 12px 12px 0;padding:20px 24px;margin-bottom:32px;">
+                <p style="margin:0;font-size:15px;color:#1e293b;line-height:1.8;white-space:pre-wrap;">{{message}}</p>
+              </div>
+
+              <!-- CTA -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:28px;">
+                <tr>
+                  <td align="center">
+                    <a href="mailto:{{from_email}}?subject=Re: Your Inquiry — StackUp Web Agency"
+                       style="display:inline-block;background:linear-gradient(135deg,#1e40af,#2563eb);color:#ffffff;font-size:15px;font-weight:600;text-decoration:none;padding:14px 36px;border-radius:10px;letter-spacing:0.3px;">
+                      Reply to {{from_name}} →
+                    </a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Divider -->
+              <hr style="border:none;border-top:1px solid #e2e8f0;margin:0 0 24px;" />
+
+              <!-- Timestamp note -->
+              <p style="margin:0;font-size:13px;color:#94a3b8;text-align:center;">
+                This message was submitted via the contact form on your website.<br/>
+                Respond within your standard 2–4 hour window to keep your SLA.
+              </p>
+            </td>
+          </tr>
+
+          <!-- ── Footer ── -->
+          <tr>
+            <td style="background:#0f172a;border-radius:0 0 16px 16px;padding:28px 48px;text-align:center;">
+              <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#ffffff;">StackUp Web Agency</p>
+              <p style="margin:0 0 12px;font-size:13px;color:#64748b;">Premium Web Solutions · Remote — Worldwide</p>
+              <p style="margin:0;font-size:12px;color:#475569;">
+                <a href="mailto:stackupwebagency@gmail.com" style="color:#60a5fa;text-decoration:none;">stackupwebagency@gmail.com</a>
+                &nbsp;·&nbsp;
+                <a href="https://wa.me/923222970998" style="color:#60a5fa;text-decoration:none;">+92 322 297 0998</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
